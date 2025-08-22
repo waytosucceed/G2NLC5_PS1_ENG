@@ -1,0 +1,242 @@
+{
+  "heading": "Singular and Plural",
+  "topics": [
+    {
+      "heading": "Singular and Plural",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which is singular?",
+    "options": [
+      { "text": "Leaves" },
+      { "text": "Trees" },
+      { "text": "Branch" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which is plural?",
+    "options": [
+      { "text": "Goose" },
+      { "text": "Moose" },
+      { "text": "Geese" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "One fox, two ______.",
+    "options": [
+      { "text": "foxs" },
+      { "text": "foxes" },
+      { "text": "fox" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "One monster, two ______.",
+    "options": [
+      { "text": "monsters" },
+      { "text": "monster" },
+      { "text": "monsteres" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "My monster has one eye, but some monsters have many ______.",
+    "options": [
+      { "text": "eyes" },
+      { "text": "eye" },
+      { "text": "eyez" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "The monster has one arm, but another has six ______.",
+    "options": [
+      { "text": "armes" },
+      { "text": "arms" },
+      { "text": "armz" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "One colour, many ______.",
+    "options": [
+      { "text": "colour" },
+      { "text": "colourss" },
+      { "text": "colours" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which is plural?",
+    "options": [
+      { "text": "Pizza" },
+      { "text": "Slice" },
+      { "text": "Pizzas" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "One big teacup, two big ______.",
+    "options": [
+      { "text": "teacup" },
+      { "text": "teacups" },
+      { "text": "teacupes" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "The monster has one special power, but some have many ______.",
+    "options": [
+      { "text": "special powers" },
+      { "text": "special poweres" },
+      { "text": "special powerz" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Fill in the blank: One funny shape, many funny ______.",
+    "options": [
+      { "text": "shape" },
+      { "text": "shapes" },
+      { "text": "shapies" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which is the correct spelling?",
+    "options": [
+      { "text": "cat" },
+      { "text": "kat" },
+      { "text": "Tak" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "One adventure, many ______.",
+    "options": [
+      { "text": "adventure" },
+      { "text": "adventures" },
+      { "text": "adventurez" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Fill in the blank: One _____, many stories.",
+    "options": [
+      { "text": "story" },
+      { "text": "storey" },
+      { "text": "storie" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "One big letter, many big ______.",
+    "options": [
+      { "text": "letters" },
+      { "text": "letter" },
+      { "text": "letteres" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which is plural?",
+    "options": [
+      { "text": "Game" },
+      { "text": "Favourite" },
+      { "text": "Powers" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "The monster has one nose, but some have three ______.",
+    "options": [
+      { "text": "nose" },
+      { "text": "noses" },
+      { "text": "nosees" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Which is singular?",
+    "options": [
+      { "text": "Pet" },
+      { "text": "Monsters" },
+      { "text": "Eyes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank: One _____, many children.",
+    "options": [
+      { "text": "child" },
+      { "text": "children" },
+      { "text": "childs" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word is spelt correctly?",
+    "options": [
+      { "text": "Fly" },
+      { "text": "Fyl" },
+      { "text": "Lyf" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word “lonely” mean?",
+    "options": [
+      { "text": "Happy with many friends" },
+      { "text": "Feeling sad because you are alone" },
+      { "text": "Excited to play a game" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence shows someone is lonely?",
+    "options": [
+      { "text": "Mia laughed with her best friends." },
+      { "text": "Sam felt sad because nobody was playing with him." },
+      { "text": "Leo ran happily in the park with his dog." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which is an example of a surprise?",
+    "options": [
+      { "text": "Eating your lunch every day" },
+      { "text": "Waking up in the morning" },
+      { "text": "Your friends shouting “Happy Birthday!” when you walk in" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
